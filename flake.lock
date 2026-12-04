@@ -284,11 +284,11 @@
         "xdph": "xdph"
       },
       "locked": {
-        "lastModified": 1796141638,
-        "narHash": "sha256-M1bRMDrh8yIZ3/x5wKLy+c+xyLgDALEwTY/VL9dmBL8=",
+        "lastModified": 1796334341,
+        "narHash": "sha256-V5t+sPD4iEpDAST/3egOTB4gp9pM35Ua38z056Zx9BI=",
         "owner": "hyprwm",
         "repo": "Hyprland",
-        "rev": "289e195da8428929037bb4de75e394ff3b2d7a4e",
+        "rev": "89f484fc1bc57769316b55793d7c8cbbe305b26c",
         "type": "github"
       },
       "original": {
@@ -943,11 +943,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1796267567,
-        "narHash": "sha256-wVaEObe2OumJ3wNAXzf5gDt6cApY/4TTWOtWAJaB3a0=",
+        "lastModified": 1796338737,
+        "narHash": "sha256-txFBLhdmUUOfGX6YFqgfPD1I2/CJzz4H54f9M+4b11s=",
         "owner": "davidlattimore",
         "repo": "wild",
-        "rev": "7dcf4bb0f5228c8610936dbf2a493f622bba2dd1",
+        "rev": "6edd66a7521dde0cc3c55f98701bd85a68c9b744",
         "type": "github"
       },
       "original": {
