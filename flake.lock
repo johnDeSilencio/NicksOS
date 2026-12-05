@@ -568,11 +568,11 @@
         "tree-sitter-rstml": "tree-sitter-rstml"
       },
       "locked": {
-        "lastModified": 1796444928,
-        "narHash": "sha256-mrk7OZWFwy+fFPaUCRwsHYDlMZG2DvVzT64bE9xNYYQ=",
+        "lastModified": 1796500076,
+        "narHash": "sha256-yHSpxpMlQ6TrbKGjURLHzyNYiwgpZ/4ZqNMZKEecC+8=",
         "owner": "johnDeSilencio",
         "repo": "neovim",
-        "rev": "2931c8094a561b72c59bc56b1dbd66d40d597abd",
+        "rev": "d57a6f3afabda060b0227d23c5f5414781239da4",
         "type": "github"
       },
       "original": {
@@ -630,11 +630,11 @@
     },
     "nixpkgs_2": {
       "locked": {
-        "lastModified": 1796214477,
-        "narHash": "sha256-3bA0YD6HvigPzB3zsjIM2Q7KxflxFDV/+CqQG3n7F08=",
+        "lastModified": 1796369363,
+        "narHash": "sha256-ZFSdGT2a6iMRkmZY7tVc6Tuxuh2+udijk/COzwU+9Uo=",
         "owner": "NixOS",
         "repo": "nixpkgs",
-        "rev": "02c2b5b48355961ddce5bb2b7d5dd1a56449ed65",
+        "rev": "64ac961a07ffd23b52f06ae9f6e6fc84dad7906e",
         "type": "github"
       },
       "original": {
@@ -693,11 +693,11 @@
         "treefmt-nix": "treefmt-nix"
       },
       "locked": {
-        "lastModified": 1796359187,
-        "narHash": "sha256-MNKgtIciBfnGCxZKXEv1AvDMGAwSnC9fwASWQ1dCI2w=",
+        "lastModified": 1796492147,
+        "narHash": "sha256-RUYDeX2EcIzKIniEwMWgF0DUfFfsyJSRkeYqzb6EPvk=",
         "owner": "openstenoproject",
         "repo": "plover-flake",
-        "rev": "12af5262fda60f295f09737ecf4fa5defa2b96b2",
+        "rev": "ec2aef2a6444d3e698b829700e72ff3d3cb5c1a8",
         "type": "github"
       },
       "original": {
@@ -833,11 +833,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1796353221,
-        "narHash": "sha256-tKpgnniZzHs0eu/1P+dvZ2admRcLS/nXtul1D0QUlgg=",
+        "lastModified": 1796466421,
+        "narHash": "sha256-INKS/ZtvjXLYYer6IiYuZWTOlThOO5mYU5YprZkA4jc=",
         "owner": "oxalica",
         "repo": "rust-overlay",
-        "rev": "1928353e39033deab9c4e158c48ece41258878ce",
+        "rev": "3c1261f35bbe790053bfd44c4878ff968f70842e",
         "type": "github"
       },
       "original": {
@@ -943,11 +943,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1796423655,
-        "narHash": "sha256-DQtzUORaOZohqV5BRF0R02/X9MksLvyhSGkUJNpxx28=",
+        "lastModified": 1796467155,
+        "narHash": "sha256-lGal+CTyHNv8ZiWGUYduRk6oTpmEqg85VTUixBYSHaA=",
         "owner": "davidlattimore",
         "repo": "wild",
-        "rev": "e89476ea1813a32f32421beac52392569e8c3460",
+        "rev": "d3dbf2db4d356111d4e34529f6031d740390714e",
         "type": "github"
       },
       "original": {
