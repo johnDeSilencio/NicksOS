@@ -138,6 +138,9 @@
         # TL;DR tool for CLI commands
         tealdeer
 
+        # For counting lines of code
+        tokei
+
         # Alternative to trash-cli written in Rust
         trashy
         usbutils
