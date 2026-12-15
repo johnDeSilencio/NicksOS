@@ -47,7 +47,7 @@
             "input=yellow;"
             "action=yellow;"
             "button=yellow;' "
-            "--cmd 'Hyprland &>/dev/null'"
+            "--cmd 'start-hyprland &>/dev/null'"
           ];
           user = "greeter";
         };
