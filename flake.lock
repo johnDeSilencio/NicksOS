@@ -35,11 +35,11 @@
     },
     "crane": {
       "locked": {
-        "lastModified": 1796168165,
-        "narHash": "sha256-YWX0RjFUUEPLpV0YAtHc9YNWkcR8Y7RDJ97E5Dmo5gE=",
+        "lastModified": 1797383977,
+        "narHash": "sha256-u1XjFo2JhkMnUTMTEdR1GiI5LOnFJf24fobt1D9U9OQ=",
         "owner": "ipetkov",
         "repo": "crane",
-        "rev": "5b11710bb76ad7a97764dc630775a89d34d8c019",
+        "rev": "d998cece3aa3e1b6bbb405f361af53b7e3682406",
         "type": "github"
       },
       "original": {
@@ -285,11 +285,11 @@
         "xdph": "xdph"
       },
       "locked": {
-        "lastModified": 1797324245,
-        "narHash": "sha256-+xDOeE8rKlsRyo2qsi8PfKk6cQb3R4ULhPjFyLPGGJ0=",
+        "lastModified": 1797439612,
+        "narHash": "sha256-RrRrzTmJosrZvZkTzmwww+YCD/XIBwDBli2ZIInxVVM=",
         "owner": "hyprwm",
         "repo": "Hyprland",
-        "rev": "2960ac33b2d26c2d8835ba9c0fc633977b9989ad",
+        "rev": "67d56b3587535fb5b83f1c72a9c5652b314954bf",
         "type": "github"
       },
       "original": {
@@ -618,11 +618,11 @@
         "tree-sitter-rstml": "tree-sitter-rstml"
       },
       "locked": {
-        "lastModified": 1797348716,
-        "narHash": "sha256-+SCB4h6l7Wr7VyRqQS+wLIdJ3F4Qi3WmJISdwpB+Lm8=",
+        "lastModified": 1797478290,
+        "narHash": "sha256-d/n5pqTm/ZzlAN6FdxyuxW8M422Mks0KBH6Ji8a28G4=",
         "owner": "johnDeSilencio",
         "repo": "neovim",
-        "rev": "d718072b5c6aafaa2178eae0ba66cd2974f4a759",
+        "rev": "9109368421577848521b1941d364b5d606635cda",
         "type": "github"
       },
       "original": {
@@ -664,11 +664,11 @@
     },
     "nixpkgs-unstable": {
       "locked": {
-        "lastModified": 1797189117,
-        "narHash": "sha256-vrZ57D6py3H5lm1PIVOoIsn2MKetRMkXCz/YKuyb19A=",
+        "lastModified": 1797333387,
+        "narHash": "sha256-9v7b6pvlx1WyNgmmyRbquy/NZUev21epOQBK3x6jFUM=",
         "owner": "NixOS",
         "repo": "nixpkgs",
-        "rev": "39b5f66b5e5b20ccd09f8bb68dfb44126068fe94",
+        "rev": "0e38b80e89954d74990f056730ca713b6d95cdd6",
         "type": "github"
       },
       "original": {
@@ -743,11 +743,11 @@
         "treefmt-nix": "treefmt-nix"
       },
       "locked": {
-        "lastModified": 1797277735,
-        "narHash": "sha256-MtJrKtOOFTqG/sCkhVcw5+xYku/rkP05zjIJnq5TFdo=",
+        "lastModified": 1797432094,
+        "narHash": "sha256-Z+SwQ3z+RR9z82GnozHoDDEI92xFUMTTDOMT+XWn5aA=",
         "owner": "openstenoproject",
         "repo": "plover-flake",
-        "rev": "f21a825e7a1a3ce92bb0a66d021c5288dd8b1ae9",
+        "rev": "244ec861600995c4b9956c4100c585345f0a1b5a",
         "type": "github"
       },
       "original": {
@@ -883,11 +883,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1797267994,
-        "narHash": "sha256-pE17kWMafXLEPPWqnKJI7JBbLxuxdnA8SSkUrhmpEcs=",
+        "lastModified": 1797427257,
+        "narHash": "sha256-aJDw22pKz/G37ccUC6a38gSKImWBa9qIQmrRWjXcmmI=",
         "owner": "oxalica",
         "repo": "rust-overlay",
-        "rev": "4740c1e9f7ac4f135d7944780e1e891f5605a9cd",
+        "rev": "5c68049ceaec8a437a9b51c325e2f6fd40dedd94",
         "type": "github"
       },
       "original": {
@@ -993,11 +993,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1797329716,
-        "narHash": "sha256-WCLCWSXywKjnJLEV/X36eFycgpGxqf31OVqoe30eK8Q=",
+        "lastModified": 1797477300,
+        "narHash": "sha256-98k7Zp8tcPCh8kZZpHNHs+f6dq6QnEH34E589bz38Wc=",
         "owner": "davidlattimore",
         "repo": "wild",
-        "rev": "e150f35e79a58f9cd7f29dd397f1a39e496353b5",
+        "rev": "0b8e330d1118796395f7d7ef113bc2f4d0b922ef",
         "type": "github"
       },
       "original": {
