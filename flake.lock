@@ -35,11 +35,11 @@
     },
     "crane": {
       "locked": {
-        "lastModified": 1797383977,
-        "narHash": "sha256-u1XjFo2JhkMnUTMTEdR1GiI5LOnFJf24fobt1D9U9OQ=",
+        "lastModified": 1797626930,
+        "narHash": "sha256-nyuiKlVSUR0uSPxoChkjRiOyr9zib9OAqIDFeCLYntU=",
         "owner": "ipetkov",
         "repo": "crane",
-        "rev": "d998cece3aa3e1b6bbb405f361af53b7e3682406",
+        "rev": "d34be037e76a38deabf3b0e5605781e667f806f0",
         "type": "github"
       },
       "original": {
@@ -285,11 +285,11 @@
         "xdph": "xdph"
       },
       "locked": {
-        "lastModified": 1797547199,
-        "narHash": "sha256-fj4OYu/ajIUVtU41i9VxRucKgo5elvk3ONNuv3jB39Q=",
+        "lastModified": 1797616390,
+        "narHash": "sha256-CBQRoMe/Ib3OLNocX3iablK7OusMPs7fISvEu/Dy6zM=",
         "owner": "hyprwm",
         "repo": "Hyprland",
-        "rev": "7648e2ed31588680d6c67a75ce7127e0df674995",
+        "rev": "d709fb08229598b992fdaf579a249ea408ea47df",
         "type": "github"
       },
       "original": {
@@ -993,11 +993,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1797585048,
-        "narHash": "sha256-pSx7gGFCgqUqaIBQt46v4hbfRnNyqlWkspXl8c/0Lgg=",
+        "lastModified": 1797653077,
+        "narHash": "sha256-cmVnO5/orJY1x31LkB1x1RZMPj1LitC0oPYHaG3OS4U=",
         "owner": "davidlattimore",
         "repo": "wild",
-        "rev": "1014d68c2c512175e0485c5a65bc1cedbbf87afa",
+        "rev": "f608158091ae911155aa8cf32be4ddae47a2d43c",
         "type": "github"
       },
       "original": {
