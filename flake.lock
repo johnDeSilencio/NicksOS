@@ -285,11 +285,11 @@
         "xdph": "xdph"
       },
       "locked": {
-        "lastModified": 1797616390,
-        "narHash": "sha256-CBQRoMe/Ib3OLNocX3iablK7OusMPs7fISvEu/Dy6zM=",
+        "lastModified": 1797706322,
+        "narHash": "sha256-TJM+BZkrKdTe+koK89VL31FaFq8TdcWlkTY5UHpbNII=",
         "owner": "hyprwm",
         "repo": "Hyprland",
-        "rev": "d709fb08229598b992fdaf579a249ea408ea47df",
+        "rev": "4e734b41349341dd8453834a1dcd5ce7406e2129",
         "type": "github"
       },
       "original": {
@@ -364,11 +364,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1797547504,
-        "narHash": "sha256-ovDlf4wX1jatohmqGh85f9fjfqQwtPeqmxONgB6xCDI=",
+        "lastModified": 1797707260,
+        "narHash": "sha256-ehi8A4iDuxBJs3G8zwIRvY9o/jE2Gr4xT2SD0bMZoPk=",
         "owner": "hyprwm",
         "repo": "hyprland-plugins",
-        "rev": "0078145ca9fd85be5689b5fa699ddecbbefc4853",
+        "rev": "530e56f22efdf6aecb71693af49d250524a8cdf3",
         "type": "github"
       },
       "original": {
@@ -618,11 +618,11 @@
         "tree-sitter-rstml": "tree-sitter-rstml"
       },
       "locked": {
-        "lastModified": 1797601135,
-        "narHash": "sha256-WXV6adC4HkZYlSlp1gSCLG9ddQ0TZu4cDmpdENSYf/Y=",
+        "lastModified": 1797738742,
+        "narHash": "sha256-/EpYtZ43TvO2P3XIY+sKGjLA/A+SZMi2SAKZKNKxhbc=",
         "owner": "johnDeSilencio",
         "repo": "neovim",
-        "rev": "a17f726463f9e5a0aad2a74cb344f90ce2c1dd25",
+        "rev": "6ae959a37d0436f3f909d23a32b17cfb88ba7511",
         "type": "github"
       },
       "original": {
@@ -680,11 +680,11 @@
     },
     "nixpkgs_2": {
       "locked": {
-        "lastModified": 1797455030,
-        "narHash": "sha256-Hfj9Ae0p9fi2b+O5NY3ohlPrzF4oZhR4WtuWeVP8AvY=",
+        "lastModified": 1797616968,
+        "narHash": "sha256-pv6XUMHcBT2kuCpkmNAsArwMfWVDijc7woXOC/LqjFI=",
         "owner": "NixOS",
         "repo": "nixpkgs",
-        "rev": "5d67bbb77f884d1241d78cc7037efa20762c5294",
+        "rev": "048a61b1bf7f1d58f3103da0f7f4b2da8e5c261c",
         "type": "github"
       },
       "original": {
@@ -743,11 +743,11 @@
         "treefmt-nix": "treefmt-nix"
       },
       "locked": {
-        "lastModified": 1797587716,
-        "narHash": "sha256-FUxruNX+q5Ki5Ov5bqveMXPo6ag0RYpkGXWtLp7qLGk=",
+        "lastModified": 1797672605,
+        "narHash": "sha256-dwUSG9EYh32NbHD+tMkUecXKeeGu4XFHE2aZNfB8TVw=",
         "owner": "openstenoproject",
         "repo": "plover-flake",
-        "rev": "6489e8091af76454c398e813d2e5544b637bd166",
+        "rev": "5883741e6641e5af8cb08a10ca7b5fe8ef7b543c",
         "type": "github"
       },
       "original": {
@@ -791,11 +791,11 @@
     "plover_2": {
       "flake": false,
       "locked": {
-        "lastModified": 1797487661,
-        "narHash": "sha256-VMpqhVY5DP0q480r0vhdFMKsuO7DGxxn/le820dGjyw=",
+        "lastModified": 1797664738,
+        "narHash": "sha256-7M83ZRHqEA/6PwZBLWnKly0Jxya/lbyaoeDmTR1VG8Q=",
         "owner": "openstenoproject",
         "repo": "plover",
-        "rev": "7c73ce9adc384e0123534778f571e85e3a9175d6",
+        "rev": "9098b26b73bfc081f28bcabf9ddc5e69c2f4fa61",
         "type": "github"
       },
       "original": {
@@ -883,11 +883,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1797580610,
-        "narHash": "sha256-yTvztENzFoHl44aZNdsOdNxVQ5RQfOhcO7C7+hGAviA=",
+        "lastModified": 1797666009,
+        "narHash": "sha256-gPhZtT84P9Pfr4iiGoQPn3jgxgXrdl/mejqc9wBjgiU=",
         "owner": "oxalica",
         "repo": "rust-overlay",
-        "rev": "7fa794cf6ea35b7d64455be9972fdd967d5748d5",
+        "rev": "de366177c8e99842f0abb5cc74fcff8dadda5e9e",
         "type": "github"
       },
       "original": {
@@ -993,11 +993,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1797653077,
-        "narHash": "sha256-cmVnO5/orJY1x31LkB1x1RZMPj1LitC0oPYHaG3OS4U=",
+        "lastModified": 1797705790,
+        "narHash": "sha256-MKRT+3RLrXBBy46/yGiOXxb4CZ/YkKsjNs310sXRuIU=",
         "owner": "davidlattimore",
         "repo": "wild",
-        "rev": "f608158091ae911155aa8cf32be4ddae47a2d43c",
+        "rev": "ffa3ff958c1d5a29079f76b78180bef91ba87545",
         "type": "github"
       },
       "original": {
