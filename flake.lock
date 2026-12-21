@@ -98,11 +98,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1797487853,
-        "narHash": "sha256-VIwO+hqaTPucB9gInsZNw3VCpLr+irPc+nq6IVZhpAc=",
+        "lastModified": 1797831594,
+        "narHash": "sha256-g3pRPnE1Tp53eoaaEpDQSryDX2CSKh25rW2f+Hz+l78=",
         "owner": "nix-community",
         "repo": "disko",
-        "rev": "a4a30114d91417e1cb2e211418eb8a952cbfd760",
+        "rev": "3e14a26897708a94c42a5ffdf1a5b5b20a46138f",
         "type": "github"
       },
       "original": {
@@ -618,11 +618,11 @@
         "tree-sitter-rstml": "tree-sitter-rstml"
       },
       "locked": {
-        "lastModified": 1797738742,
-        "narHash": "sha256-/EpYtZ43TvO2P3XIY+sKGjLA/A+SZMi2SAKZKNKxhbc=",
+        "lastModified": 1797863557,
+        "narHash": "sha256-W4Oo9smOMTitEr12SgGybn1L0LXRmR44+tTAnD/Lfyg=",
         "owner": "johnDeSilencio",
         "repo": "neovim",
-        "rev": "6ae959a37d0436f3f909d23a32b17cfb88ba7511",
+        "rev": "5ef2292cd38747ca7b3f034ebd48e904b46e8654",
         "type": "github"
       },
       "original": {
@@ -680,11 +680,11 @@
     },
     "nixpkgs_2": {
       "locked": {
-        "lastModified": 1797616968,
-        "narHash": "sha256-pv6XUMHcBT2kuCpkmNAsArwMfWVDijc7woXOC/LqjFI=",
+        "lastModified": 1797783218,
+        "narHash": "sha256-H5FnbjfEJTvkQucHt5CnEaFY4FJnNf8LvGdkVTjKRNI=",
         "owner": "NixOS",
         "repo": "nixpkgs",
-        "rev": "048a61b1bf7f1d58f3103da0f7f4b2da8e5c261c",
+        "rev": "9412c2842aee838d1bcee360844529da829c1c21",
         "type": "github"
       },
       "original": {
@@ -743,11 +743,11 @@
         "treefmt-nix": "treefmt-nix"
       },
       "locked": {
-        "lastModified": 1797759469,
-        "narHash": "sha256-4MzoBMd68rVCAiSbxMXx/7C+cszrreX5FmEYdUZ5ge4=",
+        "lastModified": 1797850728,
+        "narHash": "sha256-6QJxEzmx/YdTDtaoYovOeFrTripATi5ZVCJ0F6XGdIU=",
         "owner": "openstenoproject",
         "repo": "plover-flake",
-        "rev": "a8e5a768585b783dfe38ef16d4ae800fd25f067e",
+        "rev": "b40db23ee77f450d5b9fab2c3d1512d714f438b5",
         "type": "github"
       },
       "original": {
@@ -791,11 +791,11 @@
     "plover_2": {
       "flake": false,
       "locked": {
-        "lastModified": 1797680297,
-        "narHash": "sha256-2KWvrICRbUaoUnUoOSq63i2GFkmM3792QMcRVWWmrMI=",
+        "lastModified": 1797785300,
+        "narHash": "sha256-PAVBWBn58v0+TYoCPui8jZZUOmkBsEe++cENJWVP6l0=",
         "owner": "openstenoproject",
         "repo": "plover",
-        "rev": "d231dc2901a15248b1f8e1a2e68b2a4cfa8935a3",
+        "rev": "ee20aa1bbe6eeee3c6d85eda4086f516f9b2168d",
         "type": "github"
       },
       "original": {
@@ -883,11 +883,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1797752985,
-        "narHash": "sha256-7OztTGEjvu6ZBxzPvShvTuGO+hN85R8HHRMrDNWEkFQ=",
+        "lastModified": 1797842411,
+        "narHash": "sha256-8nGcDiriZBI7ROvf+UuLGXMeDtNvRxAADfAHt90TKMo=",
         "owner": "oxalica",
         "repo": "rust-overlay",
-        "rev": "61811966f23788444354669db4eaaa843e5a45fb",
+        "rev": "eb3ba250edb172dd250eb0665c8e46b39f6a7e8d",
         "type": "github"
       },
       "original": {
@@ -993,11 +993,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1797745994,
-        "narHash": "sha256-JUx7LbMN64nMNmzD0SeeMGWPEQi6quZKkMK1qHI0zt0=",
+        "lastModified": 1797846029,
+        "narHash": "sha256-PkXZQ5ZamDhBoC8l8COtElo+wn3cCTRFQfMn0cW5goE=",
         "owner": "davidlattimore",
         "repo": "wild",
-        "rev": "92c77cb89e9d77aa5328e065228fdf4c54850af5",
+        "rev": "455d47b24b806110ecd67b8f45b52632c1747020",
         "type": "github"
       },
       "original": {
