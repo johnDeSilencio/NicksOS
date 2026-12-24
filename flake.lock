@@ -285,11 +285,11 @@
         "xdph": "xdph"
       },
       "locked": {
-        "lastModified": 1797973850,
-        "narHash": "sha256-ThKjoLLr3E7IbYGyKkozuo7kNxYy/gy28Mc1DKt/7so=",
+        "lastModified": 1798051110,
+        "narHash": "sha256-mTpeAZkJKQvccCAInc6w6Yq0A8yG8e3Dc7/weXNfYn0=",
         "owner": "hyprwm",
         "repo": "Hyprland",
-        "rev": "34a022239b08a9b62b02cf1edba0ade660db2e10",
+        "rev": "350939a4466d684e1f437ecd3e18691e34b5bfb5",
         "type": "github"
       },
       "original": {
@@ -364,11 +364,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1797707260,
-        "narHash": "sha256-ehi8A4iDuxBJs3G8zwIRvY9o/jE2Gr4xT2SD0bMZoPk=",
+        "lastModified": 1798049532,
+        "narHash": "sha256-b/HhfOvO34osBb7R51bHJ9y/+YeLLVG2q4CiVHObHJI=",
         "owner": "hyprwm",
         "repo": "hyprland-plugins",
-        "rev": "530e56f22efdf6aecb71693af49d250524a8cdf3",
+        "rev": "dcef5405db909e1b4a24849418b3593b86197f53",
         "type": "github"
       },
       "original": {
@@ -993,11 +993,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1798016659,
-        "narHash": "sha256-EGuCj1i7J5Ev+J8yxjLY67VeAbfZHm0DJ+Gk0wRB2u8=",
+        "lastModified": 1798090201,
+        "narHash": "sha256-kVVPJLrFK5DPgDFQPwhEuok8JTacJxPhBVH3zvdPWr8=",
         "owner": "davidlattimore",
         "repo": "wild",
-        "rev": "8c75475eccf8455754cd6c7220e8717bcb1e3f53",
+        "rev": "7481fb03ad2b580ef04fe8ae261018a8f324ee85",
         "type": "github"
       },
       "original": {
