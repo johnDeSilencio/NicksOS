@@ -618,11 +618,11 @@
         "tree-sitter-rstml": "tree-sitter-rstml"
       },
       "locked": {
-        "lastModified": 1798471394,
-        "narHash": "sha256-A1RHA1KibgzCZtllMwj2+C+ThGHvwrlu+XxL6bzD7Pc=",
+        "lastModified": 1798528863,
+        "narHash": "sha256-LRGSQibMuVzoEl8xhAMYphS5pyJqZFQrXjFpx0/0IJY=",
         "owner": "johnDeSilencio",
         "repo": "neovim",
-        "rev": "e8a104dca7dd3ea66d5e30405e8639f3ecfb1a03",
+        "rev": "1a4c61654213629b9f503b5e051923b00729fc6c",
         "type": "github"
       },
       "original": {
@@ -680,11 +680,11 @@
     },
     "nixpkgs_2": {
       "locked": {
-        "lastModified": 1798352418,
-        "narHash": "sha256-HyxoX4B6qSi9OVwY6Pu7vbnonVWqjkEUvfUGelIZ3W8=",
+        "lastModified": 1798433153,
+        "narHash": "sha256-QrYslaqZivGIsnmrhSal4Jb/S4zR0DQvNH4F2uDWxG0=",
         "owner": "NixOS",
         "repo": "nixpkgs",
-        "rev": "6aa7b2cef3e53e8098d6f01a7dc8f54b350f4957",
+        "rev": "c0e0185d28c3e3e945c9a937dc59cc1f7ea5c684",
         "type": "github"
       },
       "original": {
